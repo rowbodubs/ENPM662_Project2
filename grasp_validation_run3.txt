@@ -1,0 +1,12 @@
+Finger positions (m): [0.035 0.035]
+Finger positions (m): [0. 0.]
+Finger positions (m): [0.035 0.035]
+Contact center (m): [0.5006 0.1601 0.5163]
+Contact center (m): [0.5006 0.1601 0.6308]
+Finger positions (m): [0.016 0.016]
+Contact center (m): [0.5006 0.1601 0.6858]
+Measured lift (m): [0.0041 0.0001 0.0498]
+Finger positions (m): [0.035 0.035]
+Contact center (m): [0.5006 0.1601 0.5163]
+Measured release drop (m): 0.0498
+PASS: detected, approached, grasped, lifted and released test drone

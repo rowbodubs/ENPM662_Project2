@@ -1,0 +1,21 @@
+Finger positions (m): [0.035 0.035]
+Finger positions (m): [-0.  0.]
+Finger positions (m): [0.035 0.035]
+Traceback (most recent call last):
+  File "/project2/grasp_demo.py", line 219, in <module>
+    demo.run(args.fingers_only)
+  File "/project2/grasp_demo.py", line 188, in run
+    initial = model_position()
+  File "/project2/grasp_demo.py", line 29, in model_position
+    result = subprocess.check_output(['gz', 'model', '-m', TARGET, '-p'],
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2022, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.10/subprocess.py", line 1198, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['gz', 'model', '-m', 'grasp_test_drone', '-p']' timed out after 8 seconds

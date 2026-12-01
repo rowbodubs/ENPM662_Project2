@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="gripper_box" params="name sx sy sz mass">
+    <link name="${name}">
+      <visual><geometry><box size="${sx} ${sy} ${sz}"/></geometry></visual>
+      <collision><geometry><box size="${sx} ${sy} ${sz}"/></geometry></collision>
+      <inertial>
+        <mass value="${mass}"/>
+        <inertia ixx="${mass*(sy*sy+sz*sz)/12}" iyy="${mass*(sx*sx+sz*sz)/12}" izz="${mass*(sx*sx+sy*sy)/12}" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+    </link>
+  </xacro:macro>
+  <xacro:macro name="gripper_finger" params="side sign">
+    <xacro:gripper_box name="${side}_finger" sx="0.012" sy="0.035" sz="0.070" mass="0.06"/>
+    <xacro:gripper_box name="${side}_support_lip" sx="0.014" sy="0.035" sz="0.006" mass="0.005"/>
+    <joint name="${side}_lip_mount" type="fixed">
+      <parent link="${side}_finger"/><child link="${side}_support_lip"/>
+      <origin xyz="${-sign*0.013} 0 -0.006"/>
+    </joint>
+    <joint name="${side}_finger_joint" type="prismatic">
+      <parent link="gripper_palm"/><child link="${side}_finger"/>
+      <origin xyz="${sign*0.056} 0 0.045"/>
+      <axis xyz="${sign} 0 0"/>
+      <limit lower="0" upper="0.035" effort="40" velocity="0.08"/>
+      <dynamics damping="1"/>
+    </joint>
+    <gazebo reference="${side}_finger"><mu1>1.5</mu1><mu2>1.5</mu2></gazebo>
+  </xacro:macro>
+  <xacro:macro name="parallel_gripper" params="">
+    <xacro:gripper_box name="gripper_palm" sx="0.20" sy="0.035" sz="0.020" mass="0.15"/>
+    <joint name="gripper_mount" type="fixed">
+      <parent link="ur5_tool0"/><child link="gripper_palm"/><origin xyz="0 0 0.012"/>
+    </joint>
+    <xacro:gripper_finger side="left" sign="1"/>
+    <xacro:gripper_finger side="right" sign="-1"/>
+    <link name="gripper_contact"/>
+    <joint name="gripper_contact_joint" type="fixed">
+      <parent link="gripper_palm"/><child link="gripper_contact"/><origin xyz="0 0 0.060"/>
+    </joint>
+  </xacro:macro>
+  <xacro:macro name="finger_control" params="side">
+    <joint name="${side}_finger_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/><state_interface name="velocity"/>
+    </joint>
+  </xacro:macro>
+</robot>

@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<robot name="project2_base" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Base dimensions -->
+  <xacro:property name="base_length" value="0.5"/>
+  <xacro:property name="base_width" value="0.5"/>
+  <xacro:property name="base_height" value="0.1"/>
+
+  <!-- Camera dimensions -->
+  <xacro:property name="camera_width" value="0.08"/>
+  <xacro:property name="camera_height" value="0.05"/>
+  <xacro:property name="camera_depth" value="0.04"/>
+
+  <!-- Camera mounting positions -->
+  <xacro:property name="camera1_x" value="0.2"/>
+  <xacro:property name="camera1_y" value="0.2"/>
+  <xacro:property name="camera2_x" value="-0.2"/>
+  <xacro:property name="camera2_y" value="-0.2"/>
+  <xacro:property name="camera_z" value="0.45"/>
+
+  <!-- Camera specifications -->
+  <xacro:property name="camera_resolution_width" value="640"/>
+  <xacro:property name="camera_resolution_height" value="480"/>
+  <xacro:property name="camera_horizontal_fov" value="1.0472"/>
+  <xacro:property name="camera_update_rate" value="30.0"/>
+
+  <link name="base_link">
+
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="${base_length} ${base_width} ${base_height}"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0.1 0.3 0.8 1"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="${base_length} ${base_width} ${base_height}"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="5.0"/>
+      <origin xyz="0 0 0"/>
+      <inertia
+        ixx="0.10833" ixy="0" ixz="0"
+        iyy="0.10833" iyz="0"
+        izz="0.20833"/>
+    </inertial>
+
+  </link>
+
+  <link name="arm_base_link"/>
+
+  <joint name="arm_mount_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="arm_base_link"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/>
+  </joint>
+
+  <link name="camera1_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="${camera_width} ${camera_height} ${camera_depth}"/>
+      </geometry>
+      <material name="black">
+        <color rgba="0.1 0.1 0.1 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <joint name="camera1_mount_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera1_link"/>
+    <origin xyz="${camera1_x} ${camera1_y} ${camera_z}" rpy="0 -1.5708 0"/>
+  </joint>
+
+  <link name="camera2_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="${camera_width} ${camera_height} ${camera_depth}"/>
+      </geometry>
+      <material name="black">
+        <color rgba="0.1 0.1 0.1 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <joint name="camera2_mount_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera2_link"/>
+    <origin xyz="${camera2_x} ${camera2_y} ${camera_z}" rpy="0 -1.5708 0"/>
+  </joint>
+
+  <gazebo reference="camera1_link">
+    <sensor name="camera1_sensor" type="camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <update_rate>${camera_update_rate}</update_rate>
+
+      <camera name="camera1">
+        <horizontal_fov>${camera_horizontal_fov}</horizontal_fov>
+
+        <image>
+          <width>${camera_resolution_width}</width>
+          <height>${camera_resolution_height}</height>
+          <format>R8G8B8</format>
+        </image>
+
+        <clip>
+          <near>0.05</near>
+          <far>20.0</far>
+        </clip>
+      </camera>
+
+      <plugin name="camera1_controller" filename="libgazebo_ros_camera.so">
+        <ros>
+          <namespace>/project2_base</namespace>
+        </ros>
+
+        <camera_name>camera1</camera_name>
+        <frame_name>camera1_link</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <gazebo reference="camera2_link">
+    <sensor name="camera2_sensor" type="camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <update_rate>${camera_update_rate}</update_rate>
+
+      <camera name="camera2">
+        <horizontal_fov>${camera_horizontal_fov}</horizontal_fov>
+        <image>
+          <width>${camera_resolution_width}</width>
+          <height>${camera_resolution_height}</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>20.0</far>
+        </clip>
+      </camera>
+
+      <plugin name="camera2_controller" filename="libgazebo_ros_camera.so">
+        <ros>
+          <namespace>/project2_base</namespace>
+        </ros>
+        <camera_name>camera2</camera_name>
+        <frame_name>camera2_link</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+
+  <!-- UR5 robotic arm -->
+  <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro"/>
+
+  <xacro:ur_robot
+    name="ur5"
+    tf_prefix="ur5_"
+    parent="arm_base_link"
+    ur_type="ur5"
+    joint_limits_parameters_file="$(find ur_description)/config/ur5/joint_limits.yaml"
+    kinematics_parameters_file="$(find ur_description)/config/ur5/default_kinematics.yaml"
+    physical_parameters_file="$(find ur_description)/config/ur5/physical_parameters.yaml"
+    visual_parameters_file="$(find ur_description)/config/ur5/visual_parameters.yaml"
+    generate_ros2_control_tag="false"
+    sim_gazebo="true">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:ur_robot>
+
+
+  <!-- UR5 Gazebo joint control -->
+  <ros2_control name="GazeboSystem" type="system">
+    <hardware>
+      <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+    </hardware>
+    <joint name="ur5_shoulder_pan_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="ur5_shoulder_lift_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="ur5_elbow_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="ur5_wrist_1_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="ur5_wrist_2_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="ur5_wrist_3_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+
+  <gazebo>
+    <plugin name="gazebo_ros2_control"
+            filename="libgazebo_ros2_control.so">
+      <robot_param>robot_description</robot_param>
+      <robot_param_node>robot_state_publisher</robot_param_node>
+      <parameters>/root/project2/src/project2_base/config/ur5_controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

@@ -1,0 +1,9 @@
+Finger positions (m): [0.035 0.035]
+Finger positions (m): [0. 0.]
+Finger positions (m): [0.035 0.035]
+Traceback (most recent call last):
+  File "/project2/grasp_demo.py", line 219, in <module>
+    demo.run(args.fingers_only)
+  File "/project2/grasp_demo.py", line 185, in run
+    raise RuntimeError(response.status_message)
+RuntimeError: Entity [grasp_test_stand] already exists.

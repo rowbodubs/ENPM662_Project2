@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<sdf version="1.7">
+  <model name="sjtu_drone_tagged">
+
+    <!-- Keep the drone stationary in Gazebo -->
+    <static>true</static>
+
+    <link name="base_footprint">
+
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>1.477</mass>
+        <inertia>
+          <ixx>0.1152</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.1152</iyy>
+          <iyz>0</iyz>
+          <izz>0.218</izz>
+        </inertia>
+      </inertial>
+
+      <!-- Original drone collision mesh -->
+      <collision name="drone_collision">
+        <pose>0 0 0.04 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://sjtu_drone_tagged/quadrotor_4.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+
+      <!-- Original drone visual mesh -->
+      <visual name="drone_visual">
+        <pose>0 0 0.04 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://sjtu_drone_tagged/quadrotor_4.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+
+
+      <!-- Downward-facing AprilTag -->
+      <visual name="apriltag_visual">
+        <pose>0 0 -0.002 3.14159265 0 0</pose>
+
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.125 0.125</size>
+          </plane>
+        </geometry>
+
+        <material>
+          <script>
+            <uri>model://sjtu_drone_tagged/materials/scripts</uri>
+            <uri>model://sjtu_drone_tagged/materials/textures</uri>
+            <name>AprilTag/Tag0</name>
+          </script>
+        </material>
+      </visual>
+
+
+    </link>
+  </model>
+</sdf>

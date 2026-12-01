@@ -1,0 +1,24 @@
+/**:
+  ros__parameters:
+    # AprilTag configuration
+    family: "36h11"
+    size: 0.10
+    max_hamming: 0
+
+    # Detector configuration
+    detector:
+      threads: 2
+      decimate: 2.0
+      blur: 0.0
+      refine: true
+      sharpening: 0.25
+      debug: false
+
+    # Pose estimation
+    pose_estimation_method: "pnp"
+
+    # Specific tag to detect
+    tag:
+      ids: [0]
+      frames: ["tag36h11:0"]
+      sizes: [0.10]

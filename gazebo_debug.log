@@ -1,0 +1,384 @@
+[INFO] [launch]: All log files can be found below /home/enpm662_docker/.ros/log/2026-11-30-20-12-48-399596-ninad-17964
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [17968]
+[INFO] [robot_state_publisher-2]: process started with pid [17970]
+[robot_state_publisher-2] [INFO] [1796087568.715863635] [robot_state_publisher]: got segment arm_base_link
+[robot_state_publisher-2] [INFO] [1796087568.715957742] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796087568.715967226] [robot_state_publisher]: got segment camera1_link
+[robot_state_publisher-2] [INFO] [1796087568.715972607] [robot_state_publisher]: got segment camera1_optical_frame
+[robot_state_publisher-2] [INFO] [1796087568.715977397] [robot_state_publisher]: got segment camera2_link
+[robot_state_publisher-2] [INFO] [1796087568.715981451] [robot_state_publisher]: got segment gripper_contact
+[robot_state_publisher-2] [INFO] [1796087568.715985613] [robot_state_publisher]: got segment gripper_palm
+[robot_state_publisher-2] [INFO] [1796087568.715989500] [robot_state_publisher]: got segment left_finger
+[robot_state_publisher-2] [INFO] [1796087568.715993729] [robot_state_publisher]: got segment left_support_lip
+[robot_state_publisher-2] [INFO] [1796087568.715997898] [robot_state_publisher]: got segment right_finger
+[robot_state_publisher-2] [INFO] [1796087568.716001926] [robot_state_publisher]: got segment right_support_lip
+[robot_state_publisher-2] [INFO] [1796087568.716005950] [robot_state_publisher]: got segment ur5_base
+[robot_state_publisher-2] [INFO] [1796087568.716010087] [robot_state_publisher]: got segment ur5_base_link
+[robot_state_publisher-2] [INFO] [1796087568.716014447] [robot_state_publisher]: got segment ur5_base_link_inertia
+[robot_state_publisher-2] [INFO] [1796087568.716018670] [robot_state_publisher]: got segment ur5_flange
+[robot_state_publisher-2] [INFO] [1796087568.716022734] [robot_state_publisher]: got segment ur5_forearm_link
+[robot_state_publisher-2] [INFO] [1796087568.716026825] [robot_state_publisher]: got segment ur5_ft_frame
+[robot_state_publisher-2] [INFO] [1796087568.716030946] [robot_state_publisher]: got segment ur5_shoulder_link
+[robot_state_publisher-2] [INFO] [1796087568.716035025] [robot_state_publisher]: got segment ur5_tool0
+[robot_state_publisher-2] [INFO] [1796087568.716039453] [robot_state_publisher]: got segment ur5_upper_arm_link
+[robot_state_publisher-2] [INFO] [1796087568.716043579] [robot_state_publisher]: got segment ur5_wrist_1_link
+[robot_state_publisher-2] [INFO] [1796087568.716047675] [robot_state_publisher]: got segment ur5_wrist_2_link
+[robot_state_publisher-2] [INFO] [1796087568.716051618] [robot_state_publisher]: got segment ur5_wrist_3_link
+[robot_state_publisher-2] [INFO] [1796087568.716062763] [robot_state_publisher]: got segment world
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[gzserver-1] [0m[1;33m[0m[1;33m[0mALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[gzserver-1] ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+[gzserver-1] ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[gzserver-1] AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+[gzserver-1] [1;31m[Err] [OpenAL.cc:84] [0m[1;31mUnable to open audio device[[0m[1;31mdefault[0m[1;31m]
+[gzserver-1]  Audio will be disabled.
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11345[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.172.213.28[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/project2/install/project2_base/share/project2_base/worlds/test_world.world[0m[1;32m][0m[1;32m
+[INFO] [spawn_entity.py-3]: process started with pid [18061]
+[spawn_entity.py-3] [INFO] [1796087574.373817311] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796087574.374151572] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1796087574.376536958] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1796087574.387571207] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796087574.387896065] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796087574.392568451] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [0m[1;33m[Wrn] [Event.cc:61] [0m[1;33mWarning: Deleting a connection right after creation. [0m[1;33mMake sure to save the ConnectionPtr from a Connect call
+[gzserver-1] [0m[INFO] [1796087574.722506790] [project2_base.camera1_controller]: Publishing camera info to [/project2_base/camera1/camera_info]
+[gzserver-1] [INFO] [1796087574.732347252] [project2_base.camera2_controller]: Publishing camera info to [/project2_base/camera2/camera_info]
+[spawn_entity.py-3] [INFO] [1796087574.735240838] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [project2_base]
+[gzserver-1] [INFO] [1796087574.766084911] [gazebo_ros2_control]: Loading gazebo_ros2_control plugin
+[gzserver-1] [INFO] [1796087574.770351544] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in namespace: /
+[gzserver-1] [INFO] [1796087574.770442207] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in ros 2 node: gazebo_ros2_control
+[gzserver-1] [INFO] [1796087574.774711912] [gazebo_ros2_control]: connected to service!! robot_state_publisher
+[gzserver-1] [INFO] [1796087574.775354373] [gazebo_ros2_control]: Received urdf from param server, parsing...
+[gzserver-1] [INFO] [1796087574.775400443] [gazebo_ros2_control]: Loading parameter files /project2/install/project2_base/share/project2_base/config/ur5_controllers.yaml
+[gzserver-1] [INFO] [1796087574.787597325] [gazebo_ros2_control]: Loading joint: left_finger_joint
+[gzserver-1] [INFO] [1796087574.787663285] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.787673219] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.787682011] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.787688899] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.787695502] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.787956693] [gazebo_ros2_control]: Loading joint: right_finger_joint
+[gzserver-1] [INFO] [1796087574.787988756] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788000645] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788008426] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788015613] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788021808] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788177858] [gazebo_ros2_control]: Loading joint: ur5_shoulder_pan_joint
+[gzserver-1] [INFO] [1796087574.788199059] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788211603] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788223906] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788236072] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788247357] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788416819] [gazebo_ros2_control]: Loading joint: ur5_shoulder_lift_joint
+[gzserver-1] [INFO] [1796087574.788438815] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788449440] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788456283] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788463112] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788470235] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788591752] [gazebo_ros2_control]: Loading joint: ur5_elbow_joint
+[gzserver-1] [INFO] [1796087574.788609643] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788616944] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788632678] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788639601] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788645814] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788725192] [gazebo_ros2_control]: Loading joint: ur5_wrist_1_joint
+[gzserver-1] [INFO] [1796087574.788737337] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788744337] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788750921] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788757459] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788766727] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788883937] [gazebo_ros2_control]: Loading joint: ur5_wrist_2_joint
+[gzserver-1] [INFO] [1796087574.788903820] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.788915881] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.788927663] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.788938858] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.788950260] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.789099936] [gazebo_ros2_control]: Loading joint: ur5_wrist_3_joint
+[gzserver-1] [INFO] [1796087574.789119523] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1796087574.789137443] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.789149962] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1796087574.789162256] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1796087574.789196872] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1796087574.789378621] [resource_manager]: Initialize hardware 'GazeboSystem' 
+[gzserver-1] [INFO] [1796087574.789578738] [resource_manager]: Successful initialization of hardware 'GazeboSystem'
+[gzserver-1] [INFO] [1796087574.789709925] [resource_manager]: 'configure' hardware 'GazeboSystem' 
+[gzserver-1] [INFO] [1796087574.789725764] [resource_manager]: Successful 'configure' of hardware 'GazeboSystem'
+[gzserver-1] [INFO] [1796087574.789739193] [resource_manager]: 'activate' hardware 'GazeboSystem' 
+[gzserver-1] [INFO] [1796087574.789748079] [resource_manager]: Successful 'activate' of hardware 'GazeboSystem'
+[gzserver-1] [INFO] [1796087574.789832587] [gazebo_ros2_control]: Loading controller_manager
+[gzserver-1] [WARN] [1796087574.806159164] [gazebo_ros2_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[gzserver-1] [INFO] [1796087574.806355377] [gazebo_ros2_control]: Loaded gazebo_ros2_control.
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 18061]
+[gzserver-1] [INFO] [1796087642.277185984] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gzserver-1] [INFO] [1796087642.319457405] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[gzserver-1] [INFO] [1796087642.319987653] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gzserver-1] [INFO] [1796087647.993078714] [controller_manager]: Loading controller 'arm_controller'
+[gzserver-1] [WARN] [1796087648.016434405] [arm_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[gzserver-1] [INFO] [1796087648.039836529] [controller_manager]: Configuring controller 'arm_controller'
+[gzserver-1] [INFO] [1796087648.040112559] [arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1796087648.040178544] [arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gzserver-1] [INFO] [1796087648.040238813] [arm_controller]: Using 'splines' interpolation method.
+[gzserver-1] [INFO] [1796087648.042203835] [arm_controller]: Controller state will be published at 50.00 Hz.
+[gzserver-1] [INFO] [1796087648.045245182] [arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gzserver-1] [INFO] [1796087655.628973219] [controller_manager]: Loading controller 'gripper_controller'
+[gzserver-1] [WARN] [1796087655.635356597] [gripper_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[gzserver-1] [INFO] [1796087655.658778382] [controller_manager]: Configuring controller 'gripper_controller'
+[gzserver-1] [INFO] [1796087655.659217235] [gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1796087655.659306721] [gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gzserver-1] [INFO] [1796087655.659332191] [gripper_controller]: Using 'splines' interpolation method.
+[gzserver-1] [INFO] [1796087655.662039991] [gripper_controller]: Controller state will be published at 50.00 Hz.
+[gzserver-1] [INFO] [1796087655.664915490] [gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gzserver-1] [INFO] [1796087678.468247728] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087678.468377251] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087679.482336637] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087679.831967691] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087679.832003893] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087680.841289604] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087681.191461002] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087681.191560267] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087682.198532848] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087688.945966252] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087688.946000322] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087689.961330689] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087690.306048173] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087690.306097106] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087691.316254979] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087691.667685237] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087691.667723293] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087692.691128634] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087693.033261358] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087693.033542813] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087697.048279082] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087700.921305617] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087700.921339069] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087704.938273418] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087705.411038007] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087705.411084977] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087709.437261819] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087709.872726146] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087709.872785093] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087710.879798078] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087711.253137464] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087711.253180950] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087715.280178157] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087717.322830301] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087717.322867932] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087718.336405819] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087718.706042930] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087718.706084960] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087722.734160797] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087890.060630064] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087890.060667097] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087891.067158902] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087891.418734431] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087891.418780235] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087892.437799018] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087892.772372504] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087892.772411420] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087893.783210597] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087917.279543210] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087917.279586226] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087918.290873581] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087918.634603168] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087918.634640665] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087919.643188174] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087919.999151070] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087919.999214900] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087921.007175771] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796087921.352906225] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796087921.352944886] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796087925.373636111] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088124.572398885] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088124.572435599] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088125.583308317] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088125.937827435] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088125.937898138] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088126.941226861] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088127.298898332] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088127.298975488] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088128.314219338] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088128.654118214] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088128.654159848] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088132.660568436] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088137.176148844] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088137.176184452] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088141.186659548] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088141.660549596] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088141.660604861] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088145.692820578] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088146.116782629] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088146.116828512] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088147.135261452] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088147.490816258] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088147.490849880] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088151.512491932] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088153.655380259] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088153.655422356] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088154.670256272] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088155.029352622] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088155.029389907] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088159.053237580] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088204.189367620] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088204.189523360] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088205.194124239] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088205.547573171] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088205.547612019] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088206.559709003] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088206.905049632] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088206.905103414] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088207.912254160] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088208.273137145] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088208.273230425] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088212.286102631] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088274.083387659] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088274.083447363] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088275.097229811] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088275.445004995] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088275.445092345] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088276.456230231] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088276.800547854] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088276.800584855] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088277.808816440] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088278.161924334] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088278.161975040] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088282.199179688] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088285.992466999] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088285.992501322] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088290.006192670] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088290.475593940] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088290.475628028] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088294.491214177] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088294.931969573] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088294.932015355] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088295.942548993] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088296.316891439] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088296.316934142] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088300.334690962] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088302.401326113] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088302.401365090] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088303.411522614] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088303.782465454] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088303.782499887] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088307.807156782] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088496.098684087] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088496.098721850] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088497.103857697] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088497.454780965] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088497.454867026] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088498.464498570] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088498.808501184] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088498.808536133] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088499.818209469] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088500.168088022] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088500.168161848] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088504.185132823] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088509.372639120] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088509.372678106] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088513.393168955] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088513.957443713] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088513.957485681] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088517.970469602] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088518.525694406] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088518.525739235] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088519.533309630] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088519.921617504] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088519.922259057] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088523.946246381] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088526.200889381] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088526.200948706] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088527.211103453] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796088527.577893910] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796088527.577927906] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796088531.599181409] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796089882.129836677] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796089882.129896266] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796089883.150231898] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796089883.485915942] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796089883.485999525] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796089884.513756003] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796089884.853462627] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796089884.853559216] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796089885.894466439] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796089886.218293931] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796089886.218419478] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796089890.287009225] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090031.463392860] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090031.465490360] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090033.088827929] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090033.443841950] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090033.443924404] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090034.842141964] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090035.175798916] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090035.175910554] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090036.599119887] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090036.960320580] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090036.960564053] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090042.445510575] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090184.116781076] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[gzserver-1] [ERROR] [1796090184.116896253] [controller_manager]: Controller 'joint_state_broadcaster' can not be configured from 'active' state.
+[gzserver-1] [INFO] [1796090185.486429156] [controller_manager]: Configuring controller 'arm_controller'
+[gzserver-1] [ERROR] [1796090185.486480973] [controller_manager]: Controller 'arm_controller' can not be configured from 'active' state.
+[gzserver-1] [INFO] [1796090186.866711099] [controller_manager]: Configuring controller 'gripper_controller'
+[gzserver-1] [ERROR] [1796090186.866821816] [controller_manager]: Controller 'gripper_controller' can not be configured from 'active' state.
+[gzserver-1] [INFO] [1796090241.163092452] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090241.163173165] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090242.343875753] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090242.685763334] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090242.685872736] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090243.855157120] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090244.204299042] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090244.204369598] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090245.390729620] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090245.723653858] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090245.723745134] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090250.398196074] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090418.990887180] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090418.991012749] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090420.419364980] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090420.761089094] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090420.761216102] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090422.128738740] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090422.476649923] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090422.476748181] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090423.820903066] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090424.162475074] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090424.162614541] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090429.543917642] [arm_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090537.889636186] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090537.890322208] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090539.697799317] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090540.084690624] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090540.084909771] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090541.896271922] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090542.286903842] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090542.287456236] [gripper_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090544.014692399] [gripper_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1796090544.389794513] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1796090544.389894927] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1796090551.430436298] [arm_controller]: Goal reached, success!
